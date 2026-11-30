@@ -1,0 +1,40 @@
+{
+  "transactions": 200000,
+  "fraud_total": 1619,
+  "fraud_rate_percent": 0.81,
+  "test_size": 60000,
+  "test_fraud": 468,
+  "rule_amount_gt_5000": {
+    "tp": 31,
+    "fp": 1039,
+    "fn": 437,
+    "tn": 58493,
+    "precision": 0.02897196261682243,
+    "recall": 0.06623931623931624
+  },
+  "model_threshold_0.2": {
+    "tp": 134,
+    "fp": 225,
+    "fn": 334,
+    "tn": 59307,
+    "precision": 0.3732590529247911,
+    "recall": 0.2863247863247863
+  },
+  "model_best_f1_in_sweep": {
+    "tp": 146,
+    "fp": 281,
+    "fn": 322,
+    "tn": 59251,
+    "precision": 0.34192037470725994,
+    "recall": 0.31196581196581197,
+    "threshold": 0.17762711864406777
+  },
+  "weights_standardised": {
+    "bias": -6.3563030635974,
+    "log10_amount": 0.7686693939468229,
+    "night": 0.818332956617219,
+    "velocity": 0.8816200532726362,
+    "new_device": 0.6508606282879897,
+    "far_location": 0.49892544788112003
+  }
+}
